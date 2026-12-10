@@ -14,67 +14,52 @@
 ## Шаг 1. Клонирование репозитория
 
 Откройте терминал и выполните:
-```bash
-git clone https://github.com/ВАШ_ЛОГИН/Monitoring.git
+git clone [https://github.com/ВАШ_ЛОГИН/Monitoring.git](https://github.com/z0rk1ng/Monitoring.git)
 cd Monitoring
 Шаг 2. Запуск Backend (FastAPI)
 Вся работа с бэкендом происходит в папке backend.
 
 Перейдите в папку бэкенда:
-
-bash
 cd backend
 Создайте виртуальное окружение:
-
-bash
 python -m venv venv
 Активируйте виртуальное окружение:
 (PowerShell):
-
 Set-ExecutionPolicy -ExecutionPolicy Bypass -Scope Process
 venv\Scripts\activate
 
 CMD:
-
 cmd
 venv\Scripts\activate.bat
 
 Установите зависимости:
-
 python -m pip install --upgrade pip
 pip install -r requirements.txt
+
 Запустите сервер разработки:
-
 python -m uvicorn main:app --reload
+
 Проверка:
-
 Сервер доступен по адресу: http://127.0.0.1:8000
-
 Интерактивная документация (Swagger UI): http://127.0.0.1:8000/docs
 
 Шаг 3. Запуск Frontend (React + Vite)
 Для запуска фронтенда откройте новый (второй) терминал, не закрывая тот, где работает backend.
-
 Перейдите в папку фронтенда:
-
-bash
 cd frontend
 Установите пакеты Node.js:
-
 npm install
+
 Запустите сервер разработки:
-
 npm run dev
+
 Проверка:
-
 Приложение доступно по адресу: http://localhost:5173
-
 Убедитесь, что backend запущен, чтобы фронтенд мог отправлять запросы.
 
 Шаг 4. Запуск тестов
 Тесты Backend
 Убедитесь, что вы находитесь в папке backend и виртуальное окружение (venv) активировано. Выполните:
-
 # Установка пакетов для тестов (если не установлены)
 pip install pytest httpx
 
@@ -84,7 +69,5 @@ python -m pytest tests/ -v
 
 Тесты Frontend (Vitest)
 Откройте терминал в папке frontend и выполните:
-
-bash
 npm test
 Ожидаемый результат: 2 passed.
