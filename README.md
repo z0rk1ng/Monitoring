@@ -39,6 +39,8 @@ venv\Scripts\activate.bat
 
 Установите зависимости:
 
+python -m pip install fastapi
+python -m pip install pydantic sqlalchemy
 python -m pip install uvicorn
 python -m pip install --upgrade pip
 pip install -r requirements.txt
