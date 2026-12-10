@@ -14,25 +14,32 @@
 ## Шаг 1. Клонирование репозитория
 
 Откройте терминал и выполните:
+
 git clone [https://github.com/ВАШ_ЛОГИН/Monitoring.git](https://github.com/z0rk1ng/Monitoring.git)
 cd Monitoring
+
 Шаг 2. Запуск Backend (FastAPI)
 Вся работа с бэкендом происходит в папке backend.
 
 Перейдите в папку бэкенда:
+
 cd backend
+
 Создайте виртуальное окружение:
+
 python -m venv venv
 Активируйте виртуальное окружение:
 (PowerShell):
+
 Set-ExecutionPolicy -ExecutionPolicy Bypass -Scope Process
 venv\Scripts\activate
 
 CMD:
-cmd
 venv\Scripts\activate.bat
 
 Установите зависимости:
+
+python -m pip install uvicorn
 python -m pip install --upgrade pip
 pip install -r requirements.txt
 
